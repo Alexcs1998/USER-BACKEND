@@ -20,3 +20,4 @@ class EstacionSchema(Schema):
         return {
             key : value for key, value in data.items()
         }
+    

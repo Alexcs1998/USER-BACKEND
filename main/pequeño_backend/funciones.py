@@ -34,4 +34,16 @@ def eliminar_pelicula(id):
     return [0, f"Pelicula eliminada correctamente."]
 
 
+def obtener_pelicula(id):
+    id = str(input("Ingresa el id de la pelicula: "))
+    peliculas = sql.obtener_pelicula(id)
+    print("SQL:", peliculas)
+    pelicula = crear_pelicula_py(peliculas)
+    print("PELICULA:", pelicula)
+    return pelicula
 
+def crear_pelicula_py( tupla: tuple) -> Pelicula | None:
+    if(tupla):
+        pelicula = Pelicula(tupla[0],tupla[1],tupla[2],tupla[3])
+        return pelicula
+    return None
