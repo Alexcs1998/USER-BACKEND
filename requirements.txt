@@ -1,0 +1,16 @@
+flask
+python-dotenv
+flask-restful
+flask-jwt-extended
+flask-cors
+flask-login
+flask-marshmallow
+psycopg2
+flask-sqlalchemy
+pandas
+openpyxl
+xlsxwriter
+python-docx
+reportlab
+fpdf2==2.8.2
+matplotlib
